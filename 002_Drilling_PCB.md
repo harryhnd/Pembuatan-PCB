@@ -13,6 +13,7 @@ Proses pertama dalam membuat PCB yaitu dengan melubangi PCB terlebih dahulu sesu
 ![gambar](images/join-excellon.png)
 7. Lanjut, klik kanan pada file "Combo Excellon" -> Edit. Anda akan masuk ke menu edit dari file excellon anda
 8. Buat semua diameter lubang nya sama, misal 0.8mm atau 1mm sesuai kebutuhan.
+![excellon-editor](images/edit-excellon)
 9. Setelah itu, tambahkan 4 lubang baru di 4 titik ujung board outline sebagai penanda atau acuan saat membuat jalur nanti. Cara menambahkan nya yaitu Klik +Add -> klik icon "+" di bar menu atas,
    arahkan dan klik pada 4 titik ujung board outline. Jika sudah, tekan "Esc" pada keyboard
 10. Samakan diameter 4 lubang baru yang sudah dibuat dengan diameter lubang yang lain, jika sudah sama tidak perlu diubah.
