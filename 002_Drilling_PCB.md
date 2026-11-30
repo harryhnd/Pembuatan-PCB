@@ -10,6 +10,7 @@ Proses pertama dalam membuat PCB yaitu dengan melubangi PCB terlebih dahulu sesu
    atau Klik shortcut Shift + O / Icon Target
 5. Kemudian, blok/pilih semua file excellon anda, klik menu Edit -> Join Objects -> pilih "Join Excellon(s) -> Excellon", akan terbuat pile baru dengan nama "Combo Excellon"
 6. Disable file excellon selain file "Combo Excellon tersebut" dengan cara klik kanan pada file tersebut -> Disable Plot
+![gambar](images/join-file.png)
 7. Lanjut, klik kanan pada file "Combo Excellon" -> Edit. Anda akan masuk ke menu edit dari file excellon anda
 8. Buat semua diameter lubang nya sama, misal 0.8mm atau 1mm sesuai kebutuhan.
 9. Setelah itu, tambahkan 4 lubang baru di 4 titik ujung board outline sebagai penanda atau acuan saat membuat jalur nanti. Cara menambahkan nya yaitu Klik +Add -> klik icon "+" di bar menu atas,
