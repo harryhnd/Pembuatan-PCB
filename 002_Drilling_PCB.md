@@ -15,8 +15,8 @@ Proses pertama dalam membuat PCB yaitu dengan melubangi PCB terlebih dahulu sesu
 8. Buat semua diameter lubang nya sama, misal 0.8mm atau 1mm sesuai kebutuhan.
 ![excellon-editor](images/edit-excellon.png)
 9. Setelah itu, tambahkan 4 lubang baru di 4 titik ujung board outline sebagai penanda atau acuan saat membuat jalur nanti. Cara menambahkan nya yaitu Klik +Add -> klik icon "+" di bar menu atas,
-   arahkan dan klik pada 4 titik ujung board outline. Jika sudah, tekan "Esc" pada keyboard
-![add hole](images/add-hole.png)
+   arahkan dan klik pada 4 titik ujung board outline. Jika sudah, tekan "Esc" pada keyboard.
+   ![add hole](images/add-hole.png)
 10. Samakan diameter 4 lubang baru yang sudah dibuat dengan diameter lubang yang lain, jika sudah sama tidak perlu diubah.
 ![sign-hole](images/sign-hole-for-laser.png)
 11. Jika sudah, klik "Exit Editor" -> Pilih "Yes" untuk menyimpan perubahan.
