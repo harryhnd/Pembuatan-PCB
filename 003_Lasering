@@ -1,5 +1,6 @@
 1. Siapkan PCB yang sudah dipilok hitam
 2. Jika sudah, buka software FlatCAM, klik File -> Open -> Open gerber (atau klik Ctrl + G), pilih file Outline board dan layer top atau bottom.
+![choosing-gerber-file](images/choosing-gerber-file.png)
 3. Join object semua file tadi dengan cara Klik tab Edit -> Join Objects -> Join Gerber
 4. Lalu disable semua file sebelumnya selain file Combo_Gerber (optional)
 4. Klik tab 'Tools' -> Invert Gerber tool -> Invert Gerber. Akan tercipta file baru bernama Combo_Gerber_inverted 
