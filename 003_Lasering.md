@@ -9,3 +9,5 @@
 ![mirroring-gerber](images/Mirroring-gerber.png)
 6. Setelah itu Klik File -> Export -> Export SVG. Simpan
 7. Jika pcb anda terdapat 2 layer, lakukan cara yang sama untuk layer top/bottom. Jika layer top, tidak perlu melakukan langkah ke 5 (mirroring).
+8. Langkah selanjutnya, nyalakan mesin fiber laser, dan colokkan dongle/usb mesin laser ke laptop kalian sebelum membuka software EZCAD2.
+9. Buka software EZCAD2, klik File -> Import Vector File -> pilih file SVG yang sudah dibuat sebelumnya.
