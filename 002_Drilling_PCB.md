@@ -30,3 +30,4 @@ Proses pertama dalam membuat PCB yaitu dengan melubangi PCB terlebih dahulu sesu
     Preprocessor  : grbl_11
     (parameter lain yang tidak disebutkan di atas dibiarkan default)
 13. Cek kembali, jika sudah sama, klik "Generate CNCJob object" -> Save CNC Code -> Beri nama file yang mendeskripsikan gcode tersebut, misal "Drill-0.8mm-PCB-ECU.nc" -> Klik OK
+14. Ulangi prosesnya untuk membuat gcode drill/lubang dengan diameter yang berbeda.
