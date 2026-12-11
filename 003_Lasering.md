@@ -19,7 +19,7 @@
 ![use-cor-file](images/use-cor-file.png)
 13. Okay, jika sudah, di bagian bawah, atur parameternya seperti pada gambar di bawah ini, lalu klik Red/tekan F1. Akan muncul sinar merah berbentuk kotak/persegi panjang di laser yang adalah outline PCB kita dan sesuaikan setiap sudut sinar merah persegi tersebut dengan 4 lubang pada PCB yang menjadi tanda untuk laser. (pastikan peletakkan pcb nya sama dengan saat anda melubangi pcb dengan CNC Router jika top layer, jika bottom layer, balik pcb nya/mirror berdasarkan sumbu X/horizontal)
 ![red-ligt-preview](images/red-light-preview.png)
-14. Jika sudut-sudut kotak persegi sudah pas dengan keempat lubang pada ujung pcb, tekan ESC. Kemudian checklist bagian 'Show Contour', dan tekan Red/F1 lagi, lihat apakah preview jalur yang muncul sudah pas dengan semua lubang yang ada pada pcb kita. Tekan Esc
+14. Jika sudut-sudut kotak persegi sudah pas dengan keempat lubang pada ujung pcb, tekan ESC. Kemudian checklist bagian 'Show Contour', dan tekan Red/F1 lagi, lihat apakah preview jalur yang muncul sudah pas dengan semua lubang yang ada pada pcb kita. Jika dirasa sudah sesuai dan tepat, Tekan Esc
 ![show-contour](images/show-contour.png)
 15. Sebelum marking, pastikan parameter laser yang ada di sebelah kanan, seperti pada gambar ini:
 ![use-default-param](images/use-default-param.png)
