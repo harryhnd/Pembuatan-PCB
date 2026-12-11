@@ -24,5 +24,6 @@
 15. Sebelum marking, pastikan parameter laser yang ada di sebelah kanan, seperti pada gambar ini:
 ![use-default-param](images/use-default-param.png)
 16. Terakhir, klik objek, dan tekan Mark/F2 untuk melaser PCB.
+![marking-pcb](images/mark-f2.png)
 
 Ulangi prosesnya untuk layer bottom atau lain nya.
